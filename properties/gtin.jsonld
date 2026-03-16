@@ -1,0 +1,19 @@
+{
+  "@context": {
+    "@vocab": "http://schema.org/",
+    "gs1": "https://gs1.org/voc/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "schema": "http://schema.org/"
+  },
+  "@id": "gs1:gtin",
+  "@type": "rdf:Property",
+  "rdfs:label": "GTIN",
+  "rdfs:comment": "Global Trade Item Number identifying a trade item.",
+  "rdfs:domain": {
+    "@id": "gs1:TradeItem"
+  },
+  "rdfs:range": {
+    "@id": "schema:Text"
+  }
+}

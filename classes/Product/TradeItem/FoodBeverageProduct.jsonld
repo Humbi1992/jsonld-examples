@@ -1,0 +1,16 @@
+{
+  "@context": {
+    "@vocab": "http://schema.org/",
+    "gs1": "https://gs1.org/voc/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "schema": "http://schema.org/"
+  },
+  "@id": "gs1:FoodBeverageProduct",
+  "@type": "rdfs:Class",
+  "rdfs:label": "Food and Beverage Product",
+  "rdfs:comment": "Trade item intended for human consumption.",
+  "rdfs:subClassOf": {
+    "@id": "gs1:TradeItem"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "@context": {
+    "@vocab": "http://schema.org/",
+    "gs1": "https://gs1.org/voc/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "schema": "http://schema.org/"
+  },
+  "@id": "gs1:Place",
+  "@type": "rdfs:Class",
+  "rdfs:label": "Place",
+  "rdfs:comment": "A physical place such as a store or warehouse.",
+  "rdfs:subClassOf": {
+    "@id": "gs1:Location"
+  }
+}

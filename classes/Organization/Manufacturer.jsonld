@@ -1,0 +1,16 @@
+{
+  "@context": {
+    "@vocab": "http://schema.org/",
+    "gs1": "https://gs1.org/voc/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "schema": "http://schema.org/"
+  },
+  "@id": "gs1:Manufacturer",
+  "@type": "rdfs:Class",
+  "rdfs:label": "Manufacturer",
+  "rdfs:comment": "Organization that manufactures products.",
+  "rdfs:subClassOf": {
+    "@id": "gs1:Organization"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "@context": {
+    "@vocab": "http://schema.org/",
+    "gs1": "https://gs1.org/voc/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "schema": "http://schema.org/"
+  },
+  "@id": "gs1:MedicalDevice",
+  "@type": "rdfs:Class",
+  "rdfs:label": "Medical Device",
+  "rdfs:comment": "Trade item intended for medical use and regulated as a device.",
+  "rdfs:subClassOf": {
+    "@id": "gs1:TradeItem"
+  }
+}

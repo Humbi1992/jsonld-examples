@@ -1,0 +1,13 @@
+{
+  "@context": {
+    "@vocab": "http://schema.org/",
+    "gs1": "https://gs1.org/voc/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "schema": "http://schema.org/"
+  },
+  "@id": "gs1:Product",
+  "@type": "rdfs:Class",
+  "rdfs:label": "Product",
+  "rdfs:comment": "A product that can be identified and traded using GS1 identification keys."
+}

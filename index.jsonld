@@ -1,0 +1,176 @@
+{
+  "@context": {
+    "@vocab": "http://schema.org/",
+    "gs1": "https://gs1.org/voc/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "schema": "http://schema.org/"
+  },
+  "@graph": [
+    {
+      "@id": "gs1:Product",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Product",
+      "rdfs:comment": "A product that can be identified and traded using GS1 identification keys."
+    },
+    {
+      "@id": "gs1:TradeItem",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Trade Item",
+      "rdfs:comment": "An item that is priced, ordered, or invoiced at any point in the supply chain.",
+      "rdfs:subClassOf": {
+        "@id": "gs1:Product"
+      }
+    },
+    {
+      "@id": "gs1:FoodBeverageProduct",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Food and Beverage Product",
+      "rdfs:comment": "Trade item intended for human consumption.",
+      "rdfs:subClassOf": {
+        "@id": "gs1:TradeItem"
+      }
+    },
+    {
+      "@id": "gs1:MedicalDevice",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Medical Device",
+      "rdfs:comment": "Trade item intended for medical use and regulated as a device.",
+      "rdfs:subClassOf": {
+        "@id": "gs1:TradeItem"
+      }
+    },
+    {
+      "@id": "gs1:Organization",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Organization",
+      "rdfs:comment": "A legal or functional entity participating in the supply chain."
+    },
+    {
+      "@id": "gs1:BrandOwner",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Brand Owner",
+      "rdfs:comment": "Organization owning the brand of a product.",
+      "rdfs:subClassOf": {
+        "@id": "gs1:Organization"
+      }
+    },
+    {
+      "@id": "gs1:Manufacturer",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Manufacturer",
+      "rdfs:comment": "Organization that manufactures products.",
+      "rdfs:subClassOf": {
+        "@id": "gs1:Organization"
+      }
+    },
+    {
+      "@id": "gs1:Distributor",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Distributor",
+      "rdfs:comment": "Organization that distributes products in the supply chain.",
+      "rdfs:subClassOf": {
+        "@id": "gs1:Organization"
+      }
+    },
+    {
+      "@id": "gs1:Location",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Location",
+      "rdfs:comment": "A physical or digital place identified in the GS1 system."
+    },
+    {
+      "@id": "gs1:Place",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Place",
+      "rdfs:comment": "A physical place such as a store or warehouse.",
+      "rdfs:subClassOf": {
+        "@id": "gs1:Location"
+      }
+    },
+    {
+      "@id": "gs1:Warehouse",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Warehouse",
+      "rdfs:comment": "A storage facility within the supply chain.",
+      "rdfs:subClassOf": {
+        "@id": "gs1:Place"
+      }
+    },
+    {
+      "@id": "gs1:Store",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Store",
+      "rdfs:comment": "A retail outlet where products are sold to consumers.",
+      "rdfs:subClassOf": {
+        "@id": "gs1:Place"
+      }
+    },
+    {
+      "@id": "gs1:GLN",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Global Location Number",
+      "rdfs:comment": "GS1 key used to identify locations.",
+      "rdfs:subClassOf": {
+        "@id": "gs1:Location"
+      }
+    },
+    {
+      "@id": "gs1:Address",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Address",
+      "rdfs:comment": "A postal address for a location.",
+      "rdfs:subClassOf": {
+        "@id": "gs1:Location"
+      }
+    },
+    {
+      "@id": "gs1:gtin",
+      "@type": "rdf:Property",
+      "rdfs:label": "GTIN",
+      "rdfs:comment": "Global Trade Item Number identifying a trade item.",
+      "rdfs:domain": {
+        "@id": "gs1:TradeItem"
+      },
+      "rdfs:range": {
+        "@id": "schema:Text"
+      }
+    },
+    {
+      "@id": "gs1:gln",
+      "@type": "rdf:Property",
+      "rdfs:label": "GLN",
+      "rdfs:comment": "Global Location Number identifying a location.",
+      "rdfs:domain": {
+        "@id": "gs1:Location"
+      },
+      "rdfs:range": {
+        "@id": "schema:Text"
+      }
+    },
+    {
+      "@id": "gs1:brand",
+      "@type": "rdf:Property",
+      "rdfs:label": "brand",
+      "rdfs:comment": "Brand associated with a trade item.",
+      "rdfs:domain": {
+        "@id": "gs1:TradeItem"
+      },
+      "rdfs:range": {
+        "@id": "schema:Text"
+      }
+    },
+    {
+      "@id": "gs1:netContent",
+      "@type": "rdf:Property",
+      "rdfs:label": "net content",
+      "rdfs:comment": "Net content as quantity with unit.",
+      "rdfs:domain": {
+        "@id": "gs1:TradeItem"
+      },
+      "rdfs:range": {
+        "@id": "schema:QuantitativeValue"
+      }
+    }
+  ]
+}
